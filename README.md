@@ -20,7 +20,7 @@ Stream Deck에서 멜론을 바로 조작하려고 만든 비공식 플러그인
 
 ## 멜론 실행 아이콘
 
-멜론 실행 아이콘은 [Hexaza Custom 아이콘 팩](https://github.com/andrew427dev/hexaza-custom/releases/latest)에 있습니다. 내려받아 두 번 클릭한 뒤, **시스템 → 응용 프로그램 열기** 키의 앱을 **Melon**으로 설정하고 아이콘 라이브러리에서 `melon`을 선택해 주세요.
+멜론 실행 아이콘은 [Hexaza Custom 아이콘 팩](https://github.com/andrew427dev/hexaza-custom/releases/latest)에 있습니다. `local.hexaza.custom.streamDeckIconPack`을 내려받아 두 번 클릭한 뒤, **시스템 → 응용 프로그램 열기** 키의 앱을 **Melon**으로 설정하고 아이콘 라이브러리에서 `melon`을 선택해 주세요.
 
 ## 개발
 
